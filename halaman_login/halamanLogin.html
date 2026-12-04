@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Halaman Login</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+  <main class="login-container">
+    <section class="login-card">
+      <h1>Login Akun</h1>
+      <p class="subtitle">Silakan masukkan username dan password kelas anda.</p>
+
+      <form id="login-form" action="#" method="post" novalidate>
+        <div class="input-group" id="group-username">
+          <label for="username">Username</label>
+          <input
+            type="text"
+            id="username"
+            name="username"
+            placeholder="Masukkan username"
+            required
+          >
+          <small class="error-text" id="error-username"></small>
+        </div>
+
+        <div class="input-group" id="group-password">
+          <label for="password">Password</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Masukkan password"
+            required
+          >
+          <small class="error-text" id="error-password"></small>
+        </div>
+
+        <p class="status-message" id="status-message" aria-live="polite"></p>
+
+        <button type="submit" id="btn-login">Masuk</button>
+      </form>
+
+      <div class="info-kredensial">
+        <p><strong>Username:</strong> Kelas1b</p>
+        <p><strong>Password:</strong> Kodokkoding</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="login.js"></script>
+</body>
+</html>
